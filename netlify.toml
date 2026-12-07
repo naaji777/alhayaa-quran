@@ -1,0 +1,5 @@
+# Plain static site: a single self-contained HTML page with inline CSS/JS.
+# There is no framework or build step; the repository root is published as-is.
+[build]
+  publish = "."
+  command = ""
